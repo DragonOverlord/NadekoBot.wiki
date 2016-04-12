@@ -1,7 +1,7 @@
-##**Q1: How do I get @NadekoBot#6685 to join my server?**
-*A: You either PM the invite, or use @NadekoBot#6685 j INVITE_LINK*
-##**Q2: How do I get @HaNadeko🎶#8686 to join my server and play music?**
-*A: Direct Message @Hanadeko with anything and she'll respond with the answer*
+##**Q1: How do I get the official NadekoBot to join my server?**
+*A: You either use carbonitex, DM the invite, or use @NadekoBot j INVITE_LINK*
+##**Q2: How do I get Hanadeko to join my server and play music?**
+*A: Direct Message Hanadeko with anything and she'll respond with the answer*
 ##**Q3: How can I get this bot for myself?**
 *A: Get the updater from <https://github.com/Kwoth/NadekoUpdater/releases/tag/v1.0> and follow the instructions*
 ##**Q4: I want to change permissions, but it doesn't work D:**
