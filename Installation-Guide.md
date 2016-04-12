@@ -1,7 +1,7 @@
 #Options
 There are multiple ways to install NadekoBot on either windows or linux.
-- If you have no knowledge of programming and just want to use the bot, go to [Easy setup](#Easy-setup)
-- If you want to create a 24/7 running bot, go to [Host on Server using VPS](#Host on Server using VPS)
+- If you have no knowledge of programming and just want to use the bot, go to [Easy setup](#easy-setup)
+- If you want to create a 24/7 running bot, go to [Host on Server using VPS](#host-on-server-using-vps)
 - If you want to make changes to the source, go to Source installation guide
 
 #Easy setup
