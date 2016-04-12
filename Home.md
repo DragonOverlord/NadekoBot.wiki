@@ -1,6 +1,5 @@
-Welcome to the NadekoBot wiki!
-
 #Introduction
+Welcome to the NadekoBot wiki!
 NadekoBot is a bot created by [Kwoth](https://github.com/Kwoth) for Discord.
 It is written in C# and uses the [Discord.NET library](https://github.com/rogueexception/discord.net/)
 
