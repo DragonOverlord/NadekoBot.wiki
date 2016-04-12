@@ -7,7 +7,7 @@
 ##**Q4: I want to change permissions, but it doesn't work D:**
 *to change permissions, you have to first have or set the `;permsrole`. Only the owner of the server can change permissions without having this role.*
 ##**Q5: I want to disable NSFW on my server, please?**
-*A: You would first have to be able to change permissions (see* ***Q4*** *), and then run `;sm NSFW disable`*
+*A: You would first have to be able to change permissions (see* ***[Q4]*** *), and then run `;sm NSFW disable`*
 ##**Q6: How do I get NadekoFlowers/whatever I changed my currency to?**
 *A: You get NadekoFlowers by answering Triviaquestions, which you can then either plant (for more!) or spend on healing|setting your type in the Pokemon game, or give away.*
 ##**Q7: I have an issue/bug/suggestion, where can I get it noticed?**
