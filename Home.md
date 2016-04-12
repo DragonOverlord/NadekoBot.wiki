@@ -5,7 +5,7 @@ It is written in C# and uses the [Discord.NET library](https://github.com/roguee
 
 #Table Of Contents
 This wiki contains the following:
-- Frequently Asked Questions
+- [[Frequently Asked Questions]]
 - An Installation Guide
 - And more to come!
 
