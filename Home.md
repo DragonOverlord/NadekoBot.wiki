@@ -9,5 +9,5 @@ This wiki contains the following:
 - An Installation Guide
 - And more to come!
 
-You can help in creating this wiki by editing in [Pluriscient Dragon Overlord's fork](https://github.com/DragonOverlord/NadekoBot/wiki).
+You can help in creating this wiki by editing in [Pluriscient Dragon Overlord's fork](https://github.com/DragonOverlord/NadekoBot/wiki) or modifying some things in your own fork and then [merging it](http://roman-ivanov.blogspot.nl/2013/11/how-to-merge-github-wiki-changes-from.html)
 
